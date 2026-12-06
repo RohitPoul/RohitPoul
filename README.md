@@ -15,21 +15,24 @@
 
 <h2 align="center">Featured Projects</h2>
 
-<p align="center">
-  <a href="https://github.com/RohitPoul/Person-3-Reload-Potfolio">
-    <img src="https://opengraph.githubassets.com/b9aa958ffa39ce9af1a8f5991f01abc751aea6e454989eec30862ad01bcdad35/RohitPoul/Person-3-Reload-Potfolio" width="49%" alt="Persona 3 Reload Portfolio">
-  </a>
-  <a href="https://github.com/RohitPoul/Telegram-Sticker-Maker-And-Auto-Uploader">
-    <img src="https://opengraph.githubassets.com/e18032f62a48ba40e616e374f7dbf7021f6cac727ee3b31815035572ce6a0cda/RohitPoul/Telegram-Sticker-Maker-And-Auto-Uploader" width="49%" alt="Telegram Sticker Maker and Auto Uploader">
-  </a>
-</p>
-
-<p align="center">
-  <sub><b>Persona 3 Reload Portfolio</b> &nbsp;·&nbsp; React &nbsp;·&nbsp; Vite &nbsp;·&nbsp; Framer Motion</sub>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <sub><b>Telegram Sticker Maker</b> &nbsp;·&nbsp; Electron &nbsp;·&nbsp; Python &nbsp;·&nbsp; Telethon</sub>
-</p>
-
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/RohitPoul/Person-3-Reload-Potfolio">
+        <img src="assets/repo-p3r.svg" width="100%" alt="Persona 3 Reload Portfolio" />
+      </a>
+      <br />
+      <sub><b>Persona 3 Reload Portfolio</b> &nbsp;·&nbsp; React &nbsp;·&nbsp; Vite &nbsp;·&nbsp; Framer Motion</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/RohitPoul/Telegram-Sticker-Maker-And-Auto-Uploader">
+        <img src="assets/repo-sticker.svg" width="100%" alt="Telegram Sticker Maker and Auto Uploader" />
+      </a>
+      <br />
+      <sub><b>Telegram Sticker Maker</b> &nbsp;·&nbsp; Electron &nbsp;·&nbsp; Python &nbsp;·&nbsp; Telethon</sub>
+    </td>
+  </tr>
+</table>
 <h2 align="center">GitHub Activity</h2>
 
 <p align="center">
