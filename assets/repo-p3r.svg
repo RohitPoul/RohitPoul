@@ -1,0 +1,21 @@
+<svg width="420" height="150" viewBox="0 0 420 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="419" height="149" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <!-- Repo Icon -->
+  <path d="M22 25.75C22 24.7835 22.7835 24 23.75 24H34.25C35.2165 24 36 24.7835 36 25.75V38.25C36 39.2165 35.2165 40 34.25 40H23.75C22.7835 40 22 39.2165 22 38.25V25.75ZM23.75 25.5C23.6119 25.5 23.5 25.6119 23.5 25.75V35.25H34.5V25.75C34.5 25.6119 34.3881 25.5 34.25 25.5H23.75ZM23.5 36.75V38.25C23.5 38.3881 23.6119 38.5 23.75 38.5H34.25C34.3881 38.5 34.5 38.3881 34.5 38.25V36.75H23.5Z" fill="#FF8A3D"/>
+  <!-- Title -->
+  <text x="44" y="36" fill="#FFD3A6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Person-3-Reload-Potfolio</text>
+  <!-- Description -->
+  <text x="22" y="64" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5">
+    <tspan x="22" dy="0">A modern, interactive portfolio website inspired by</tspan>
+    <tspan x="22" dy="19">Persona 3 Reload's UI design with smooth animations.</tspan>
+  </text>
+  <!-- Footer Stats -->
+  <circle cx="27" cy="122" r="5" fill="#FF8A3D"/>
+  <text x="38" y="126" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">React · Vite</text>
+  <!-- Star -->
+  <path d="M135 115.5L136.8 119.2L140.9 119.8L137.95 122.7L138.65 126.8L135 124.85L131.35 126.8L132.05 122.7L129.1 119.8L133.2 119.2L135 115.5Z" fill="#FF8A3D"/>
+  <text x="145" y="126" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">10</text>
+  <!-- Fork -->
+  <path d="M180 116C178.9 116 178 116.9 178 118C178 118.8 178.5 119.5 179.2 119.8V121.2C179.2 122.2 180 123 181 123H183V124.2C182.3 124.5 181.8 125.2 181.8 126C181.8 127.1 182.7 128 183.8 128C184.9 128 185.8 127.1 185.8 126C185.8 125.2 185.3 124.5 184.6 124.2V123H186.6C187.6 123 188.4 122.2 188.4 121.2V119.8C189.1 119.5 189.6 118.8 189.6 118C189.6 116.9 188.7 116 187.6 116C186.5 116 185.6 116.9 185.6 118C185.6 118.8 186.1 119.5 186.8 119.8V121.2C186.8 121.3 186.7 121.4 186.6 121.4H181C180.9 121.4 180.8 121.3 180.8 121.2V119.8C181.5 119.5 182 118.8 182 118C182 116.9 181.1 116 180 116Z" fill="#8B949E"/>
+  <text x="194" y="126" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">2</text>
+</svg>
