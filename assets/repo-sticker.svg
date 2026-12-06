@@ -1,0 +1,21 @@
+<svg width="420" height="150" viewBox="0 0 420 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="419" height="149" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <!-- Repo Icon -->
+  <path d="M22 25.75C22 24.7835 22.7835 24 23.75 24H34.25C35.2165 24 36 24.7835 36 25.75V38.25C36 39.2165 35.2165 40 34.25 40H23.75C22.7835 40 22 39.2165 22 38.25V25.75ZM23.75 25.5C23.6119 25.5 23.5 25.6119 23.5 25.75V35.25H34.5V25.75C34.5 25.6119 34.3881 25.5 34.25 25.5H23.75ZM23.5 36.75V38.25C23.5 38.3881 23.6119 38.5 23.75 38.5H34.25C34.3881 38.5 34.5 38.3881 34.5 38.25V36.75H23.5Z" fill="#FF8A3D"/>
+  <!-- Title -->
+  <text x="44" y="36" fill="#FFD3A6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Telegram-Sticker-Maker-And-Auto-Uploader</text>
+  <!-- Description -->
+  <text x="22" y="64" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5">
+    <tspan x="22" dy="0">Cross-platform Electron &amp; Python app to create,</tspan>
+    <tspan x="22" dy="19">convert, and auto-upload Telegram sticker packs.</tspan>
+  </text>
+  <!-- Footer Stats -->
+  <circle cx="27" cy="122" r="5" fill="#FF8A3D"/>
+  <text x="38" y="126" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">Electron · Python</text>
+  <!-- Star -->
+  <path d="M160 115.5L161.8 119.2L165.9 119.8L162.95 122.7L163.65 126.8L160 124.85L156.35 126.8L157.05 122.7L154.1 119.8L158.2 119.2L160 115.5Z" fill="#FF8A3D"/>
+  <text x="170" y="126" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">13</text>
+  <!-- Fork -->
+  <path d="M205 116C203.9 116 203 116.9 203 118C203 118.8 203.5 119.5 204.2 119.8V121.2C204.2 122.2 205 123 206 123H208V124.2C207.3 124.5 206.8 125.2 206.8 126C206.8 127.1 207.7 128 208.8 128C209.9 128 210.8 127.1 210.8 126C210.8 125.2 210.3 124.5 209.6 124.2V123H211.6C212.6 123 213.4 122.2 213.4 121.2V119.8C214.1 119.5 214.6 118.8 214.6 118C214.6 116.9 213.7 116 212.6 116C211.5 116 210.6 116.9 210.6 118C210.6 118.8 211.1 119.5 211.8 119.8V121.2C211.8 121.3 211.7 121.4 211.6 121.4H206C205.9 121.4 205.8 121.3 205.8 121.2V119.8C206.5 119.5 207 118.8 207 118C207 116.9 206.1 116 205 116Z" fill="#8B949E"/>
+  <text x="219" y="126" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">3</text>
+</svg>
