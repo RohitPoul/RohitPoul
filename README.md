@@ -17,18 +17,18 @@
 
 <p align="center">
   <a href="https://github.com/RohitPoul/Person-3-Reload-Potfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RohitPoul&repo=Person-3-Reload-Potfolio&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&icon_color=FF8A3D&border_color=30363D&border_radius=12&cache_seconds=86400" alt="Persona 3 Reload Portfolio">
+    <img src="https://YOUR-APP.vercel.app/api/pin/?username=RohitPoul&repo=Person-3-Reload-Potfolio&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&icon_color=FF8A3D&border_color=30363D&border_radius=12" alt="Persona 3 Reload Portfolio">
   </a>
   <a href="https://github.com/RohitPoul/Telegram-Sticker-Maker-And-Auto-Uploader">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RohitPoul&repo=Telegram-Sticker-Maker-And-Auto-Uploader&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&icon_color=FF8A3D&border_color=30363D&border_radius=12&cache_seconds=86400" alt="Telegram Sticker Maker and Auto Uploader">
+    <img src="https://YOUR-APP.vercel.app/api/pin/?username=RohitPoul&repo=Telegram-Sticker-Maker-And-Auto-Uploader&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&icon_color=FF8A3D&border_color=30363D&border_radius=12" alt="Telegram Sticker Maker and Auto Uploader">
   </a>
 </p>
 
 <h2 align="center">GitHub Activity</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RohitPoul&show_icons=true&hide_border=false&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&icon_color=FF8A3D&border_color=30363D&border_radius=12&cache_seconds=86400&custom_title=Rohit%20Poul%27s%20Stats" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RohitPoul&layout=compact&langs_count=6&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&border_color=30363D&border_radius=12&cache_seconds=86400&custom_title=Top%20Languages" alt="Top languages">
+  <img height="170" src="https://YOUR-APP.vercel.app/api?username=RohitPoul&show_icons=true&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&icon_color=FF8A3D&border_color=30363D&border_radius=12&custom_title=Rohit%20Poul%27s%20Stats" alt="GitHub stats">
+  <img height="170" src="https://YOUR-APP.vercel.app/api/top-langs/?username=RohitPoul&layout=compact&langs_count=6&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&border_color=30363D&border_radius=12&custom_title=Top%20Languages" alt="Top languages">
 </p>
 
 <p align="center">
