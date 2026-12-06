@@ -15,24 +15,34 @@
 
 <h2 align="center">Featured Projects</h2>
 
-<p align="center">
-  <a href="https://github.com/RohitPoul/Person-3-Reload-Potfolio">
-    <img src="https://YOUR-APP.vercel.app/api/pin/?username=RohitPoul&repo=Person-3-Reload-Potfolio&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&icon_color=FF8A3D&border_color=30363D&border_radius=12" alt="Persona 3 Reload Portfolio">
-  </a>
-  <a href="https://github.com/RohitPoul/Telegram-Sticker-Maker-And-Auto-Uploader">
-    <img src="https://YOUR-APP.vercel.app/api/pin/?username=RohitPoul&repo=Telegram-Sticker-Maker-And-Auto-Uploader&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&icon_color=FF8A3D&border_color=30363D&border_radius=12" alt="Telegram Sticker Maker and Auto Uploader">
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RohitPoul/Person-3-Reload-Potfolio">Persona 3 Reload Portfolio</a></h3>
+      A modern, interactive portfolio inspired by Persona 3 Reload's UI. Built with React, with smooth animations, music and a gaming aesthetic.<br><br>
+      <img src="https://img.shields.io/github/languages/top/RohitPoul/Person-3-Reload-Potfolio?style=flat-square&labelColor=0D1117&color=FF8A3D&label=lang" alt="language">
+      <img src="https://img.shields.io/github/stars/RohitPoul/Person-3-Reload-Potfolio?style=flat-square&labelColor=0D1117&color=FF8A3D&label=stars" alt="stars">
+      <img src="https://img.shields.io/github/forks/RohitPoul/Person-3-Reload-Potfolio?style=flat-square&labelColor=0D1117&color=FF8A3D&label=forks" alt="forks"><br>
+      <a href="https://persona3.rohitpoul.workers.dev"><img src="https://img.shields.io/badge/live-demo-FF8A3D?style=flat-square&labelColor=0D1117" alt="live demo"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RohitPoul/Telegram-Sticker-Maker-And-Auto-Uploader">Telegram Sticker Maker</a></h3>
+      Create sticker packs and auto-upload them to Telegram.<br><br>
+      <img src="https://img.shields.io/github/languages/top/RohitPoul/Telegram-Sticker-Maker-And-Auto-Uploader?style=flat-square&labelColor=0D1117&color=FF8A3D&label=lang" alt="language">
+      <img src="https://img.shields.io/github/stars/RohitPoul/Telegram-Sticker-Maker-And-Auto-Uploader?style=flat-square&labelColor=0D1117&color=FF8A3D&label=stars" alt="stars">
+      <img src="https://img.shields.io/github/forks/RohitPoul/Telegram-Sticker-Maker-And-Auto-Uploader?style=flat-square&labelColor=0D1117&color=FF8A3D&label=forks" alt="forks">
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">GitHub Activity</h2>
 
 <p align="center">
-  <img height="170" src="https://YOUR-APP.vercel.app/api?username=RohitPoul&show_icons=true&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&icon_color=FF8A3D&border_color=30363D&border_radius=12&custom_title=Rohit%20Poul%27s%20Stats" alt="GitHub stats">
-  <img height="170" src="https://YOUR-APP.vercel.app/api/top-langs/?username=RohitPoul&layout=compact&langs_count=6&bg_color=0D1117&title_color=FF8A3D&text_color=E6EDF3&border_color=30363D&border_radius=12&custom_title=Top%20Languages" alt="Top languages">
+  <img src="https://streak-stats.demolab.com?user=RohitPoul&background=0D1117&border=30363D&ring=FF8A3D&fire=FF8A3D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=FFD3A6&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="GitHub streak">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=RohitPoul&background=0D1117&border=30363D&ring=FF8A3D&fire=FF8A3D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=FFD3A6&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="GitHub streak">
+  <img src="https://img.shields.io/github/followers/RohitPoul?style=flat-square&labelColor=0D1117&color=FF8A3D&label=followers" alt="followers">
 </p>
 
 <h2 align="center">Get in Touch</h2>
